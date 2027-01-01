@@ -27,7 +27,7 @@ jobs:
       - uses: github/codeql-action/init@v4
         with: { languages: kotlin }
       - uses: actions/setup-java@v6
-        with: { distribution: temurin, java-version: 25 }
+        with: { distribution: temurin, java-version: 21 }
       - uses: gradle/actions/setup-gradle@v6
       - run: ./gradlew :androidApp:compileDebugKotlin
       - uses: github/codeql-action/analyze@v4

@@ -14,9 +14,6 @@ plugins {
     alias(libs.plugins.detekt)
 }
 
-// Detekt 1.23.x rejects the JVM version of a newer JDK as its target (25 fails).
-tasks.withType<io.gitlab.arturbosch.detekt.Detekt>().configureEach { jvmTarget = "17" }
-
 // ── Root Detekt ───────────────────────────────────────────────────────────────
 detekt {
     config.setFrom(rootProject.file("config/detekt/detekt.yml"))

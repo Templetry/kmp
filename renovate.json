@@ -1,4 +1,15 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>Templetry/renovate-config"]
+  "extends": [
+    "github>Templetry/renovate-config"
+  ],
+  "packageRules": [
+    {
+      "description": "Detekt 1.23.x cannot run on JDK 25; lift this once Detekt supports it.",
+      "matchDatasources": [
+        "java-version"
+      ],
+      "allowedVersions": "<25"
+    }
+  ]
 }
